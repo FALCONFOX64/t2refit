@@ -34,6 +34,8 @@ The script is read-only. It does not use sudo and it does not use the network. I
 
 Read [docs/index.md](docs/index.md). Hardware notes, the approved desktop list, and the lab catalog are separate.
 
+The desktop software list is [docs/userspace-software.md](docs/userspace-software.md).
+
 If you want the lab map, open [docs/offensive/overview.md](docs/offensive/overview.md) and then the [catalog](docs/offensive/catalog.md). From a checkout, list groups without installing anything:
 
 ```bash

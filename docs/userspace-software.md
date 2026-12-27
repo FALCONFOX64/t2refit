@@ -6,7 +6,7 @@ Approved desktop software for that machine. Install with Fedora `dnf`, or as a F
 
 None of these touch Touch ID, the T2 services, or the display mux. firewalld and SELinux are already on. Keep both on. The Touch ID setup depends on SELinux staying enforcing. Nothing was installed to record this list, and `/etc` was not modified.
 
-This page records an approved install list. It is not a measurement from the 2026-10-06 scan in `docs/hardware-scan.md`. Whether these packages run on this MacBookPro16,1 was not measured. Label: open. The note on each row is why the package was approved.
+This page records an approved install list. It is not a measurement from the 2026-10-06 scan in `docs/hardware-scan.md`. The install-status section below is a later read-only check of what is present. Whether these packages run on this MacBookPro16,1 was not measured. Label: open. The note on each row is why the package was approved.
 
 Home for each package is Fedora packaging, Flathub, GitHub, or PortSwigger, as the row says. This repo records the list. The named upstream ships the package.
 
@@ -52,6 +52,33 @@ Only on networks and systems the person running them is authorized to test.
 | Nmap | `sudo dnf install nmap` | Network scanning. |
 | OWASP ZAP | Flathub | Web application testing. |
 | Burp Suite Community | PortSwigger | Web application testing. |
+
+## Install status
+
+Read-only check. Label: observed. Queries: `rpm -q`, `dnf list --installed`, `flatpak list`, `command -v`, plus `systemctl is-active firewalld` and `getenforce`. `rpm -q` exited 21 because some named packages are absent; each package still returned a status. Flatpak 1.18.4 is present and `flatpak list` returned no applications. No other query failed.
+
+- **Thunderbird** — dnf — not installed
+- **Evolution** — dnf — not installed
+- **evolution-ews** — dnf — not installed
+- **Geary** — dnf — not installed
+- **Betterbird** — Flathub — not installed
+- **Proton Mail Bridge** — Flathub — not installed
+- **firewalld** — dnf — installed, active
+- **SELinux** — system — Enforcing
+- **KeePassXC** — dnf — not installed
+- **Bitwarden** — Flathub — not installed
+- **Lynis** — dnf — not installed
+- **AIDE** — dnf — not installed
+- **ClamAV** (`clamav`) — dnf — not installed
+- **clamav-update** — dnf — not installed
+- **OpenSnitch** — Fedora repos or GitHub — not installed
+- **GnuPG** (`gnupg2`) — dnf — installed
+- **Kleopatra** — dnf — not installed
+- **YubiKey Manager** (`yubikey-manager`) — dnf — not installed
+- **Wireshark** — dnf — not installed
+- **Nmap** — dnf — not installed
+- **OWASP ZAP** — Flathub — not installed
+- **Burp Suite Community** — PortSwigger — not installed
 
 ## Caution
 
