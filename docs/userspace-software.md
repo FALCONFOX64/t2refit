@@ -2,6 +2,8 @@
 
 Recorded 2026-10-16. Reference machine: MacBookPro16,1 on Fedora.
 
+Credit: the [t2linux](https://t2linux.org/) project ([GitHub](https://github.com/t2linux)) for Linux on Intel T2 Macs, and falconfox ([FALCONFOX64](https://github.com/FALCONFOX64)) for this repository.
+
 Approved desktop software for that machine. Install with Fedora `dnf`, or as a Flatpak from Flathub. Burp Suite Community comes from PortSwigger. OpenSnitch comes from the Fedora repositories or from GitHub.
 
 None of these touch Touch ID, the T2 services, or the display mux. firewalld and SELinux are already on. Keep both on. The Touch ID setup depends on SELinux staying enforcing. Nothing was installed to record this list, and `/etc` was not modified.
